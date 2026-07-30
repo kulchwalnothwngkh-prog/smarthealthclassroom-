@@ -1,0 +1,6 @@
+{
+  "name": "Smart Health Classroom",
+  "description": "AI-Powered Healthy Learning Environment Dashboard with real-time environmental metrics, AI recommendations, 5-language translation, and authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
